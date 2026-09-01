@@ -14,11 +14,6 @@ I approach coding the same way I approach basketball and the gym:
 
 Whether I’m debugging code or grinding out reps, I believe in discipline, consistency, and continuous improvement.
 
-## 📊 Current Season Goals
-
-- 🔥 Build 5 polished portfolio projects  
-- 💼 Land a tech internship  
-- 📚 Continue leveling up at NAIT  
 
 ## 💻 Developer Mindset
 
