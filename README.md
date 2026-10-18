@@ -4,7 +4,7 @@
 
 ## 🏆 About Me
 
-Thank you for visiting! I’m currently studying at NAIT and building my skills in web development and programming.
+I’m a NAIT student and building my skills in web development and programming.
 I approach coding the same way I approach basketball and the gym:
 
 - 🧠 Study the fundamentals  
