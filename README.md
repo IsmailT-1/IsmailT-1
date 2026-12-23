@@ -1,10 +1,10 @@
 # Hi, I'm Ismail! 👋
 
-🎓 I am a student at **Northern Alberta Institute of Technology (NAIT)** in Edmonton, Alberta and am a Web Design & Development Student!
+🎓 I am a graduate of **Northern Alberta Institute of Technology (NAIT)** in Edmonton, Alberta and am a Web Design & Development!
 
 ## 🏆 About Me
 
-I’m a NAIT student and building my skills in web development and programming.
+I’m a currently building my skills in web development and programming.
 I approach coding the same way I approach basketball and the gym:
 
 - 🧠 Study the fundamentals  
