@@ -33,4 +33,4 @@ I bring:
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [Click Here!](www.linkedin.com/in/ismail-rahman-839bb3345)
+- 💼 LinkedIn: [Click Here!](https://www.linkedin.com/in/ismail-t-rahman/)
