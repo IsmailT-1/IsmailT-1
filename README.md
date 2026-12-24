@@ -7,7 +7,7 @@
 I’m a currently building my skills in web development and programming.
 I approach coding the same way I approach basketball and the gym:
 
-- 🧠 Study the fundamentals  
+- 🧠 Always keep learning  
 - 🔁 Practice consistently  
 - 📈 Track performance  
 - 🏀 Play to win — as a team  
